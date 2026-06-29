@@ -1,0 +1,27 @@
+{
+  "name": "growler",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A nice terminal weather app built with OpenTUI + React + TanStack Query on Bun.",
+  "workspaces": {
+    "packages": ["apps/*", "packages/*"],
+    "catalog": {
+      "react": "^19.2.0",
+      "@types/react": "^19.2.0",
+      "@tanstack/react-query": "^5.90.3",
+      "typescript": "^5.9.2"
+    }
+  },
+  "scripts": {
+    "dev": "bun run --cwd apps/tui dev",
+    "start": "bun run --cwd apps/tui start",
+    "typecheck": "bun run --filter '*' typecheck",
+    "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "catalog:",
+    "typescript": "catalog:"
+  }
+}
